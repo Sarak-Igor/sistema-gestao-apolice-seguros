@@ -1,0 +1,12 @@
+INTEGRANTES DO GRUPO - BIG 5
+Sistema Híbrido de Seguros - Sprint 4
+FIAP - Challenge Banco de Dados
+
+1) Lucca Phelipe Masini - RM 564121
+2) Luis Fernando de Oliveira Salgado - RM 561401  
+3) Igor Paixão Sarak - RM 563726
+4) Bernardo Braga Perobeli - RM 562468
+
+Data: 08/10/2025
+Versão: 4.0 - Híbrido
+Status: Sistema híbrido completo e testado

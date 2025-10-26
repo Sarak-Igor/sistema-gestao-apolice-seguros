@@ -1,0 +1,75 @@
+# Sistema Híbrido SQL + NoSQL - Sprint 4
+# Arquivos a serem ignorados pelo Git
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+log/
+
+# Dados sensíveis
+*.env
+config_local.py
+secrets.json
+config_local.py.example
+
+# Backups
+backups/
+*.backup
+*.bak
+
+# Dados de teste grandes
+07_dados_exemplo/base64/
+07_dados_exemplo/csv/dados_grandes.csv
+
+# Evidências temporárias
+04_documentacao/evidencias/prints_mongodb/*.png
+04_documentacao/evidencias/resultados_consultas/*.txt
+04_documentacao/evidencias/casos_teste/*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# MongoDB
+data/
+mongodb_data/
+
+# MySQL
+*.sql.backup

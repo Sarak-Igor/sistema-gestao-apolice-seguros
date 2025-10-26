@@ -1,0 +1,22 @@
+# Requisitos para o Sistema de Popular Bancos de Dados
+# Sistema de Gerenciamento de Apólices de Seguro - Sprint 3
+
+# Banco de dados MySQL
+mysql-connector-python>=8.0.0
+
+# Banco de dados MongoDB
+pymongo>=4.0.0
+
+# Configurações e variáveis de ambiente
+python-dotenv>=0.19.0
+
+# Utilitários para data e tempo (já incluído no Python 3.7+)
+# datetime
+# random
+# json
+# base64
+# logging
+# sys
+# os
+# re
+# time

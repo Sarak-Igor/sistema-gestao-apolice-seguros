@@ -1,0 +1,39 @@
+# Frontend Streamlit - Sistema de Gerenciamento de Apólices
+# Dependências principais
+
+# Streamlit e componentes
+streamlit>=1.31.0
+streamlit-aggrid>=0.3.4
+streamlit-option-menu>=0.3.6
+
+# Visualização de dados
+plotly>=5.18.0
+plotly-express>=0.4.1
+
+# Manipulação de dados
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Bancos de dados
+mysql-connector-python>=8.2.0
+pymongo>=4.6.0
+
+# Configuração e utilitários
+python-dotenv>=1.0.0
+
+# Exportação de dados
+openpyxl>=3.1.0
+reportlab>=4.0.0
+
+# Validação e formatação
+validators>=0.20.0
+python-dateutil>=2.8.0
+
+# Interface e UX
+streamlit-authenticator>=0.2.3
+streamlit-ace>=0.1.1
+
+# Cache e performance (removido streamlit-cache-data - não existe)
+
+# Desenvolvimento (opcional)
+pytest>=7.4.3

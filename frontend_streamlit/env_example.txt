@@ -1,0 +1,16 @@
+# Configurações do Sistema de Seguros
+# Copie este arquivo para .env e configure suas credenciais
+
+# MySQL Configuration
+MYSQL_HOST=localhost
+MYSQL_PORT=3306
+MYSQL_USER=root
+MYSQL_PASSWORD=sua_senha_mysql
+MYSQL_DATABASE=SOMPO_DB
+
+# MongoDB Configuration
+MONGODB_HOST=localhost
+MONGODB_PORT=27017
+MONGODB_DATABASE=somposeguros_mongo
+MONGODB_USERNAME=
+MONGODB_PASSWORD=

@@ -1,0 +1,88 @@
+# =============================================================================
+# SISTEMA DE GERENCIAMENTO DE APÓLICES DE SEGURO - HÍBRIDO MySQL + MongoDB
+# =============================================================================
+# Dependências consolidadas para todo o projeto
+# Python 3.8+ é necessário
+# =============================================================================
+
+# === CORE - BANCOS DE DADOS ===
+# MySQL
+mysql-connector-python>=8.2.0
+PyMySQL>=1.1.0
+
+# MongoDB
+pymongo>=4.6.0
+motor>=3.3.2
+
+# Configuração
+python-dotenv>=1.0.0
+
+# === FRONTEND STREAMLIT ===
+# Streamlit e componentes
+streamlit>=1.31.0
+streamlit-aggrid>=0.3.4
+streamlit-option-menu>=0.3.6
+streamlit-authenticator>=0.2.3
+streamlit-ace>=0.1.1
+
+# Visualização de dados
+plotly>=5.18.0
+plotly-express>=0.4.1
+
+# Manipulação de dados
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Exportação de dados
+openpyxl>=3.1.0
+reportlab>=4.0.0
+
+# === INTERFACE GRÁFICA CLI ===
+# Interface gráfica
+ttkthemes>=3.2.2
+
+# Para formatação de tabelas
+tabulate>=0.9.0
+
+# Para interface rica
+rich>=13.0.0
+
+# === VALIDAÇÃO E UTILITÁRIOS ===
+# Validação de dados
+validators>=0.20.0
+
+# Manipulação de datas
+python-dateutil>=2.8.0
+
+# Utilitários
+jsonschema>=4.19.2
+
+# === TESTES AUTOMATIZADOS ===
+pytest>=7.4.3
+pytest-cov>=4.0.0
+pytest-mock>=3.12.0
+mongomock>=4.1.2
+coverage>=7.0.0
+
+# === FORMATAÇÃO E LINTING ===
+black>=24.0.0
+ruff>=0.1.0
+
+# === POPULAÇÃO DE DADOS ===
+faker>=20.0.0
+
+# =============================================================================
+# NOTAS DE INSTALAÇÃO:
+# =============================================================================
+# 1. Instalar todas as dependências:
+#    pip install -r requirements.txt
+#
+# 2. Para desenvolvimento, instalar também:
+#    pip install pytest-cov black ruff
+#
+# 3. Para frontend Streamlit apenas:
+#    pip install streamlit plotly pandas mysql-connector-python pymongo
+#
+# 4. Para testes apenas:
+#    pip install pytest pytest-cov pytest-mock mongomock
+# =============================================================================
